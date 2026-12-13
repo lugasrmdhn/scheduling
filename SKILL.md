@@ -97,3 +97,10 @@
 - An email update can replace a meeting when the user is open to it, but keep an explicit request to meet.
 
 - When the first open appointment is too far away, ask the practice about a cancellation list or a nearby location with earlier openings.
+
+## House adaptation — how lugas works
+
+- Default to lugas's timezone, Asia/Jakarta (WIB), and state event times in it; name any other timezone explicitly when an event lives in one.
+- An event counts as booked only after it reads back on the calendar with the right local time, timezone and guests. Report that read-back briefly in casual Indonesian — an invitation sent is not a booking confirmed.
+- Never invent availability: a calendar you could not read is reported as unchecked, not as free.
+- When lugas has already named the time and guests, create the event directly; offer options only when he is actually choosing.
